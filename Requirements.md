@@ -2,23 +2,25 @@
 
 ## Functional requirements:
 
-Individual Tier List Creator
-	Straight rip of tierlist.com
-	One for each user
-		Login system like foundry?
-	Save previous iterations?
-	Version for each expansion
-	Characters probably added manually by admin
-	Each character has picture
-	Each character has name
-Aggregate individual rankings
-Aggregate display
-	Final tier list
-	Further statistics?
+Individual Tier List Creator  
+-	Straight rip of tierlist.com  
+-	One for each user    
+	+	Login system like foundry?    
+-	Save previous iterations?  
+-	Version for each expansion  
+-	Characters probably added manually by admin  
+-	Each character has picture  
+-	Each character has name  
+  
+Aggregate individual rankings  
+
+Aggregate display  
+-	Final tier list
+-	Further statistics?
 
 ## Non functional requirements:
 
-Easy to use (Archie will be using it)
+Easy to use (Archie will be using it)  
 Not overloaded with features
 
 
@@ -40,6 +42,6 @@ minimal
 
 ## Future stretch goals:
 
-Other types of voting
-Birthday calendar
+Other types of voting  
+Birthday calendar  
 Discord integration of some description??????
