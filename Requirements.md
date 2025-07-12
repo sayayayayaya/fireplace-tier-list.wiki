@@ -6,8 +6,6 @@ Individual Tier List Creator
 -	Straight rip of tierlist.com  
 -	One for each user    
 	+	Login system like foundry?    
--	Save previous iterations?  
--	Version for each expansion  
 -	Characters probably added manually by admin  
 -	Each character has picture  
 -	Each character has name  
@@ -42,6 +40,7 @@ minimal
 
 ## Future stretch goals:
 
+Select set of characters by expansion  
 Other types of voting  
 Birthday calendar  
 Discord integration of some description??????
